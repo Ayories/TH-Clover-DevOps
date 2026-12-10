@@ -1,5 +1,5 @@
 # Pinned by tag and digest (checked against Docker Hub on 2026-11-26).
-FROM python:3.12.16-slim-trixie@sha256:191083cdf6c7bda8c76158983163ead5d5cf7b77cf3033e805bb0f5296f51b4b
+FROM python:3.15.0-slim-trixie@sha256:f5b92f2a669a4c347044f29367f31983280b648250ca94dea66f98c53bc87e58
 
 # CI passes the Git commit: docker build --build-arg REVISION=<40-character SHA>
 ARG REVISION=unknown
